@@ -191,6 +191,24 @@ strong {
   color: var(--ink);
   border-color: var(--ink);
 }
+.cta-alt {
+  margin: 1.25rem 0 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.cta-alt a {
+  color: var(--forest);
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+  transition: border-color 0.2s ease;
+}
+
+.cta-alt a:hover {
+  border-color: var(--forest);
+}
 
 /* Closing signature */
 .signature {
@@ -380,6 +398,7 @@ a {
 
     <div class="cta-wrap">
       <a href="https://cal.com/sol-ubxs4z/discovery-call" class="cta">Book a discovery call →</a>
+      <p class="cta-alt">Already know what you need? <a href="https://cal.com/sol-ubxs4z/coaching-session">Book a session directly.</a></p>
     </div>
   </section>
 
